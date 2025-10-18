@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembayaran Tiket Konser</title>
+    <link rel="stylesheet" href="stylepembayaran.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Pembayaran Tiket Konser</h1>
+            <p>Selesaikan pembayaran Anda untuk mengamankan tiket Anda</p>
+        </header>
+        
+        <div class="main-content">
+            <div class="ticket-details">
+                <h2>Detail Pemesanan Tiket</h2>
+                <div class="event-info">
+                    <h3>Konser Musik Spektakuler</h3>
+                    <p><i>📍</i> Stadion Utama Gelora Bung Karno, Jakarta</p>
+                    <p><i>📅</i> Sabtu, 25 November 2023</p>
+                    <p><i>⏰</i> 19:00 WIB - Selesai</p>
+                </div>
+                
+                <div class="ticket-summary">
+                    <h3>Ringkasan Pembayaran</h3>
+                    <div class="summary-item">
+                        <span>Tiket VIP (x2)</span>
+                        <span>Rp 1.500.000</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Biaya Layanan</span>
+                        <span>Rp 50.000</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Pajak</span>
+                        <span>Rp 75.000</span>
+                    </div>
+                    <div class="summary-item total">
+                        <span>Total Pembayaran</span>
+                        <span>Rp 1.625.000</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="payment-form">
+                <h2>Informasi Pembayaran</h2>
+                
+                <div class="form-group">
+                    <label for="name">Nama Lengkap</label>
+                    <input type="text" id="name" placeholder="Masukkan nama lengkap">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Masukkan alamat email">
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Nomor Telepon</label>
+                    <input type="tel" id="phone" placeholder="Masukkan nomor telepon">
+                </div>
+                
+                <h2>Metode Pembayaran</h2>
+                
+                <div class="payment-methods">
+                    <div class="payment-method active" data-method="credit">
+                        <i>💳</i>
+                        <p>Kartu Kredit</p>
+                    </div>
+                    <div class="payment-method" data-method="debit">
+                        <i>🏦</i>
+                        <p>Kartu Debit</p>
+                    </div>
+                    <div class="payment-method" data-method="ewallet">
+                        <i>📱</i>
+                        <p>E-Wallet</p>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="card-number">Nomor Kartu</label>
+                    <input type="text" id="card-number" placeholder="1234 5678 9012 3456">
+                </div>
+                
+                <div class="card-details">
+                    <div class="form-group">
+                        <label for="expiry-date">Tanggal Kadaluarsa</label>
+                        <input type="text" id="expiry-date" placeholder="MM/YY">
+                    </div>
+                    <div class="form-group">
+                        <label for="cvv">CVV(Card Verification Value.)</label>
+                        <input type="text" id="cvv" placeholder="123">
+                    </div>
+                </div>
+                
+                <button class="btn" id="pay-button">Bayar Sekarang</button>
+                
+                <p class="security-note">
+                    🔒 Pembayaran Anda aman dan terenkripsi
+                </p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="confirmation-modal" id="confirmation-modal">
+        <div class="modal-content">
+            <h2>Konfirmasi Pembayaran</h2>
+            <p>Apakah Anda yakin ingin melanjutkan pembayaran sebesar <strong>Rp 1.625.000</strong> untuk tiket konser?</p>
+            <div class="modal-buttons">
+                <button class="modal-btn confirm-btn" id="confirm-payment">Ya, Lanjutkan</button>
+                <button class="modal-btn cancel-btn" id="cancel-payment">Batal</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="scrippembayaran.js"></script>
+</body>
+</html>

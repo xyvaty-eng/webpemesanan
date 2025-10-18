@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TicketConcert - Beranda</title>
+    <link rel="stylesheet" href="berandastyle.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="konstruksi.png"TicketConcert" onerror="this.src='https://via.placeholder.com/50x50?text=TC'">
+                <span>TicketConcert</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="active">Beranda</a></li>
+                <li><a href="#events">Event</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#help">Bantuan</a></li>
+                <li><a href="login.html" class="login-btn">Login</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Konser Terbaik Menantimu</h1>
+            <p>Temukan dan pesan tiket konser favoritmu dengan mudah dan aman</p>
+            <div class="search-container">
+                <input type="text" placeholder="Cari artis, venue, atau event..." id="searchInput">
+                <button onclick="searchEvents()">Cari</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Events -->
+    <section id="events" class="featured-events">
+        <div class="container">
+            <h2>Event Terpopuler</h2>
+            <div class="events-grid" id="featuredEvents">
+                <!-- Events akan di-load oleh JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2>🎯 Cara Memesan Tiket</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Cari Event</h3>
+                    <p>Temukan konser favoritmu</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Pilih Tiket</h3>
+                    <p>Pilih jenis dan jumlah tiket</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Bayar</h3>
+                    <p>Lakukan pembayaran dengan mudah</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>E-Tiket</h3>
+                    <p>Terima tiket digitalmu</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>Tentang TicketConcert</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>TicketConcert adalah platform pemesanan tiket konser terpercaya. Kami menyediakan akses mudah dan aman untuk mendapatkan tiket event musik favorit Anda.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Help Section -->
+    <section id="help" class="help-section">
+        <div class="container">
+            <h2>Butuh Bantuan?</h2>
+            <div class="help-content">
+                <div class="help-item">
+                    <h3>📞 Hubungi Kami</h3>
+                    <p>Customer Service: (+62) 85701715732</p>
+                    <p>Email: support@ticketconcert.com</p>
+                </div>
+                <div class="help-item">
+                    <h3>❓ FAQ</h3>
+                    <p>Cari jawaban untuk pertanyaan umum tentang pemesanan tiket, pembayaran, dan lainnya.</p>
+                </div>
+                <div class="help-item">
+                    <h3>💬Chat</h3>
+                    <p>Dapatkan bantuan melalui chat kami,Jangan ragu untuk bertanya.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TicketConcert</h3>
+                    <p>Platform pemesanan tiket konser terpercaya di Indonesia</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#events">Event</a></li>
+                        <li><a href="#about">Tentang Kami</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#help">Bantuan</a></li>
+                        <li><a href="#contact">Kontak</a></li>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 TicketConcert Web ESEMKITA RPL. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Detail Event -->
+    <div id="eventModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <img id="eventImage" src="" alt="Event Image" class="modal-img">
+            <h2 id="eventTitle"></h2>
+            <p id="eventDate"></p>
+            <p id="eventLocation"></p>
+            <p id="eventDescription"></p>
+            <h3 id="eventPrice"></h3>
+            <button id="buyTicketBtn" onclick="goToPayment()">Beli Tiket</button>
+        </div>
+    </div>
+
+    <script src="beranda.js"></script>
+</body>
+</html>

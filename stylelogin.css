@@ -1,0 +1,281 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap');
+
+/* ===== RESET & DASAR ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #c9d6ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* ===== CONTAINER UTAMA ===== */
+.container {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.35);
+  position: relative;
+  overflow: hidden;
+  width: 768px;
+  max-width: 100%;
+  min-height: 480px;
+}
+
+/* ===== TEKS DASAR ===== */
+.container p {
+  font-size: 14px;
+  margin: 20px 0;
+}
+
+.container span {
+  font-size: 12px;
+}
+
+.container a {
+  color: #333;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.container button {
+  background: #512da8;
+  color: #fff;
+  font-size: 12px;
+  padding: 10px 45px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.container button.hidden {
+  background: transparent;
+  border: 2px solid #fff;
+}
+
+/* ===== FORM ===== */
+.form-container {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  transition: all 0.6s ease-in-out;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sign-in, .sign-up {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container form {
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  padding: 20px 40px;
+  gap: 10px;
+}
+
+/* ===== INPUT & PASSWORD GROUP ===== */
+.container input,
+.input-group {
+  width: 100%;
+}
+
+.container input {
+  background: #eee;
+  border: none;
+  padding: 12px 15px;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.input-group {
+  position: relative;
+}
+
+.input-group input {
+  padding-right: 40px;
+}
+
+.input-group .toggle-password {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 16px;
+  color: #666;
+}
+
+/* ===== ANIMASI SLIDE LOGIN/REGISTER ===== */
+.sign-up {
+  left: 0;
+  opacity: 0;
+  z-index: 1;
+  transform: translateX(0);
+}
+
+.container.active .sign-up {
+  transform: translateX(100%);
+  opacity: 1;
+  z-index: 5;
+  animation: show 0.6s;
+}
+
+.sign-in {
+  left: 0;
+  z-index: 2;
+}
+
+.container.active .sign-in {
+  transform: translateX(100%);
+}
+
+@keyframes show {
+  0%, 49.99% {
+    opacity: 0;
+    z-index: 1;
+  }
+  50%, 100% {
+    opacity: 1;
+    z-index: 5;
+  }
+}
+
+/* ===== SOSIAL MEDIA ===== */
+.social-icons {
+  margin: 15px 0;
+}
+
+.social-icons a {
+  border: 1px solid #ccc;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 5px;
+  width: 40px;
+  height: 40px;
+  color: #333;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  background: #512da8;
+  color: #fff;
+}
+
+/* ===== TOGGLE PANEL ===== */
+.toggle-container {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 50%;
+  height: 100%;
+  overflow: hidden;
+  transition: all 0.6s ease-in-out;
+  z-index: 100;
+}
+
+.container.active .toggle-container {
+  transform: translateX(-100%);
+}
+
+.toggle {
+  background: linear-gradient(to right, #5c6bc0, #512da8);
+  color: #fff;
+  height: 100%;
+  width: 200%;
+  position: relative;
+  left: -100%;
+  transform: translateX(0);
+  transition: transform 0.6s ease-in-out;
+  display: flex;
+}
+
+.container.active .toggle {
+  transform: translateX(50%);
+}
+
+.toggle-panel {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 30px;
+}
+
+/* ===== SYARAT & KETENTUAN ===== */
+.terms {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  font-size: 13px;
+  gap: 8px;
+  margin-top: 5px;
+  text-align: left;
+}
+
+.terms input {
+  transform: scale(1.1);
+}
+
+.terms a {
+  color: #512da8;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* ===== BUTTON DALAM FORM ===== */
+.container form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #512da8;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 5px;
+}
+
+.container form button:hover {
+  background-color: #6a4be4;
+}
+
+/* ===== POSISI FIX TULISAN “BUAT AKUN” & SYARAT ===== */
+.form-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.form-subtitle {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 15px;
+}
